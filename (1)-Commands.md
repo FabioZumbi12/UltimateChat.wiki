@@ -1,4 +1,4 @@
-## Commands and Permissions:
+# Commands and Permissions:
 The permissions for "Global", "Local" and "Tell" channels are given by default;
 
 Anyways, you can negate the permission uchat.player to remove all default permissions (for Bukkit).
@@ -15,14 +15,14 @@ _[] = Optional_
 > **/{channel} {message}**  
 > To send a message to specific channel without focus.  
 
-## Channel permissions
+## Channel Permissions
 With the read permission the player can join and listen to messages on channel, but cant send messages.  
 To send messages the player need to have read and write permissions.​  
 
 `To read channel messages: uchat.channel.<channelname>.read`  
 `To send messages on this channel: uchat.channel.<channelname>.write`
 
-## Other commands
+## Other Commands
 > **/tell {player} [message]** - _uchat.tell_  
 > To lock private messages with a player or send a message direct to player.
 
