@@ -15,13 +15,13 @@ uchat.cmd.ignore.player
 uchat.cmd.reload
 ```
 
-### Channels
+### Channels:
 ```
 uchat.channel.{channel}.read
 uchat.channel.{channel}.write
 ```
 
-### Chat Related
+### Chat Related:
 ```
 uchat.cant-ignore.<player/channel> - This player/channel can't be ignored
 uchat.chat.mention - To allow mention players on chat
@@ -32,7 +32,7 @@ uchat.channel.admin - To allow use of channel admin (if exists)​
 uchat.discord.mention - Allow player to send @everyone and @here to discord (if enabled on channel)
 ```
 
-### Bypasses
+### Bypass:
 ```
 uchat.bypass-spam​
 uchat.bypass-enhancement​
