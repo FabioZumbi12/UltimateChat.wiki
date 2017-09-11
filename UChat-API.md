@@ -26,7 +26,13 @@ Example to use with **pom.xml**:
 Example to use with **gradle**:
 
 ```
-_soon_
+repositories {
+    maven { url = "https://raw.github.com/FabioZumbi12/UltimateChat/mvn-repo/" }
+}
+
+dependencies {
+    compile 'br.net.fabiozumbi12.UltimateChat:UltimateChat-[Check below for dependency names]:[Plugin Version]'
+}
 ```
 
 **Check the dependency names and APIs: [Click Here](https://github.com/FabioZumbi12/UltimateChat/tree/mvn-repo/br/net/fabiozumbi12/UltimateChat)**
