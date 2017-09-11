@@ -22,3 +22,4 @@ Additionally, you can set other channel to receive messages about player join/le
 Theres other options like enable send server commands using a discord channel, format for discord > minecraft and hover message, and the permission `uchat.discord.mention` to allow mentions on discord form minecraft.
 
 On Uchat configuration you can set a list of whitelist and blacklist commands too.
+Change the join/leave and start/stop messages on language file.
