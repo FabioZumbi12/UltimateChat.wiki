@@ -23,16 +23,16 @@ To send messages the player need to have read and write permissions.​
 `To send messages on this channel: uchat.channel.<channelname>.write`
 
 ## Other Commands
-> **/tell {player} [message]** - _uchat.tell_  
+> **/tell {player} [message]** - _uchat.cmd.tell_  
 > To lock private messages with a player or send a message direct to player.
 
-> **/r {message}** - _uchat.tell_  
+> **/r {message}** - _uchat.cmd.tell_  
 > To respond the last private message received.
 
-> **/umsg {player} {message}** - _uchat.umsg_  
+> **/umsg {player} {message}** - _uchat.cmd.umsg_  
 > To send a message directo player without formats. Goot to use with other plugins to send clean system messages to players.
 
-> **/ubroad {message} [hover:{message}] [click:{cmd}] [suggest:{msg or cmd}]** - uchat.broadcast
+> **/ubroad {message} [hover:{message}] [click:{cmd}] [suggest:{msg or cmd}]** - uchat.cmd.broadcast
 > Send broadcast messages with optional hover message, click and suggest actions. You can change or add more aliases like /all <message> on config file. On click:<cmd> and suggest:<msg or cmd> you can use {clicked} to put the player name who clicked on command.
 
 > **/chat clear** - _uchat.cmd.clear_  
@@ -50,5 +50,5 @@ To send messages the player need to have read and write permissions.​
 > **/chat ignore {channel/player}** - _uchat.cmd.ignore.player_ or _uchat.cmd.ignore.channel_  
 > To ignore a channel or player and dont receive the channel/player messages.
 
-> **/chat reload** - _uchat.admin_, OP or from console  
+> **/chat reload** - _uchat.cmd.reload_, uchat.admin_, OP or from console  
 > Reload the config and language files.
