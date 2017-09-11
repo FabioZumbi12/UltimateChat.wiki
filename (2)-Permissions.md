@@ -15,6 +15,12 @@ uchat.cmd.ignore.player
 uchat.cmd.reload
 ```
 
+### Channels
+```
+uchat.channel.{channel}.read
+uchat.channel.{channel}.write
+```
+
 ### Chat Related
 ```
 uchat.cant-ignore.<player/channel> - This player/channel can't be ignored
