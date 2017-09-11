@@ -1,5 +1,3 @@
-# Permissions:
-
 Here is all permissions for uchat.
 
 ### Commands:
