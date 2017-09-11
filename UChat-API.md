@@ -63,3 +63,5 @@ if (channel != null){
    channel
 }
 ```
+
+Note: Try to do not use other methods from **Uchat.get()** because this can change or be removed and break your plugin.
