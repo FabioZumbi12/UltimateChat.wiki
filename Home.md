@@ -2,6 +2,8 @@
 # Welcome to the UltimateChat wiki!
 
 ## Available versions:
+Since **1.8.0** build you can use the same jar for all APIs and plataforms. Just download and put on your server **plugins** or **mods** folder, including BungeeCoord.
+
 Spigot: https://www.spigotmc.org/resources/uchat.23767/  
 Bukkit: https://dev.bukkit.org/projects/uchat  
 Sponge: https://ore.spongepowered.org/FabioZumbi12/UltimateChat
