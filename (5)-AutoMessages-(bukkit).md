@@ -1,6 +1,5 @@
-UChat have a system for automessage like /ubroadcast with support to link, hover, command on click and site url.
-
-To use the player name on command on click use {player} as placeholder.
+UChat have a system for automessage like /ubroadcast with support to link, hover, command on click and site url.  
+To use the player name with {player} as placeholder for commands.  
 
 The default configuration:
 ```
@@ -16,5 +15,5 @@ messages
      onclick: Command on click here!      # On click text with placeholder {clicked} to show who clicked.
      url: http://google.com               # Some url to go on click. Need to have "http://" to url work.
 ```
-If you dont want hover message or click command, set to '' (blank quotes).
+If you dont want hover message or click command, set to '' (blank quotes).  
 Use **/chat reload** to get the changes on "automessages.yml" working.
