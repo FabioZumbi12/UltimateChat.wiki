@@ -32,3 +32,8 @@ _soon_
 **Check the dependency names and APIs: [Click Here](https://github.com/FabioZumbi12/UltimateChat/tree/mvn-repo/br/net/fabiozumbi12/UltimateChat)**
 
 # Listening Events
+The chat events are:
+**SendChannelMessageEvent** - To listen to chat before formats. In this event you can add/remove custom tags for tags replecement, listen to receivers and the message, and get the default builder.
+
+**PostFormatChatMessageEvent** - To listen to formatted messages, and for the message will be sent for each player on the channel. This event listen for tell and console messages too.
+
