@@ -2,9 +2,10 @@ You can use channels to fire come commands as aliases. This will make easy to us
 
 Go to plugins folder, channels/ and on a channel-name.yml, edit the options on channelAlias and set enable to true.  
 ​
-* On **sendAs **you set if the command alias will be sent using **player **name or **console**;​
-* On **cmd **you set the command alias to use in this channel;​
+* On **sendAs** you set if the command alias will be sent using **player** name or **console**;​
+* On **cmd** you set the command alias to use in this channel;​
 * After change this use /chat reload.​
+
 Now, when a player enter in this channel using /ch {channel-name} the message will be send as command until the player is on that channel.  
 
 Example:
