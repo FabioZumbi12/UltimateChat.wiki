@@ -18,7 +18,7 @@ _[] = Optional_
 ## Channel permissions
 With the read permission the player can join and listen to messages on channel, but cant send messages.  
 To send messages the player need to have read and write permissions.​  
-Code (Text):  
+
 `To read channel messages: uchat.channel.<channelname>.read`  
 `To send messages on this channel: uchat.channel.<channelname>.write`
 
