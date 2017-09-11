@@ -1,4 +1,16 @@
 ![logo](https://media-elerium.cursecdn.com/attachments/123/595/uchat.png)  
-Welcome to the UltimateChat wiki!
+# Welcome to the UltimateChat wiki!
+
+***
+
+## Available versions:
+Spigot: https://www.spigotmc.org/resources/uchat.23767/  
+Bukkit: https://dev.bukkit.org/projects/uchat  
+Sponge: https://ore.spongepowered.org/FabioZumbi12/UltimateChat
+
+## Source:
+The source is available on GitHub: https://github.com/FabioZumbi12/UltimateChat
+
+***
 
 See the wiki pages on right sidebar >>
