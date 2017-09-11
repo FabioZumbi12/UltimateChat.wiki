@@ -34,6 +34,12 @@ _soon_
 ## Listening Events
 The chat events are:  
 **SendChannelMessageEvent** - To listen to chat before formats. In this event you can add/remove custom tags for tags replecement, listen to receivers and the message, and get the default builder.  
+Example for add a replecement:
+```
+public void uchatListener(SendChannelMessageEvent event){
+   event.addTag("{pvpmaster}","&cPvP&f&4MASTER&r")
+}
+```
 
 **PostFormatChatMessageEvent** - To listen to formatted messages, and for the message will be sent for each player on the channel. This event listen for tell and console messages too.  
 
