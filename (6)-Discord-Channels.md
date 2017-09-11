@@ -2,18 +2,18 @@ Use UltimateChat together with your server discord.
 
 Enabling discord you will have a simple channels to send/listen messages from discord > minecraft (and inverse) with a few configurations.  
 
-To start using uchat with you discord channels follow this steps (may vary between Sponge and Bukkit):  
+### To start using uchat with you discord channels follow this steps (may vary between Sponge and Bukkit)  
 
 * Follow this instructions to create a bot to use with uChat: https://github.com/reactiflux/discord-irc/wiki/Creating-a-discord-bot-&-getting-a-token
 * After that, go to UltimateChat configuration and put the provided token on `discord > token` and set `use` to **true**.
-* Just reload and if the token is correct you will see the message with **[JDA] Sucessful Login** on your console.
+* Just reload and if the token is correct you will see the message with **[JDA] Successful Login** on your console.
 
 
-Now you need to enable the channels you want to use together with discord.  
+### Now you need to enable the channels you want to use together with discord:  
 * Go to channels folder and open a channel file.
 * On `discord` option change the `mode` to `SEND, LISTEN or BOTH` (self explanatory).
-* Now go to your `discord > options > Appearance`and near the botton, enable the `Developer Mode`.
-* Now go to the text you want to link with a uchat channel and right-click and choose `Copy ID`.
+* Now go to your `discord > options > Appearance` and near the footer, enable the `Developer Mode`.
+* Now go to the discord text channel you want to link with a uchat channel and right-click in the channel name and choose `Copy ID`.
 * Paste this id on `channelID` of uchat channel file configuration.
 * Reload uchat and start to use this channel to send;receiver messages from/to discord.
 
