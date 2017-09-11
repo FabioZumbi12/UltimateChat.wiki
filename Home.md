@@ -11,6 +11,9 @@ Sponge: https://ore.spongepowered.org/FabioZumbi12/UltimateChat
 ## Source:
 The source is available on GitHub: https://github.com/FabioZumbi12/UltimateChat
 
+## Dev Builds:
+Dev build on Jenkins: [![Build Status](http://areaz12server.net.br:8080/buildStatus/icon?job=UltimateChat)](http://areaz12server.net.br:8080/job/UltimateChat/)
+
 ***
 
 See the wiki pages on right sidebar >>
