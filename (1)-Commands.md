@@ -1,4 +1,3 @@
-# Commands and Permissions:
 The permissions for "Global", "Local" and "Tell" channels are given by default;
 
 Anyways, you can negate the permission uchat.player to remove all default permissions (for Bukkit).
