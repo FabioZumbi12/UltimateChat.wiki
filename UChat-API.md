@@ -37,7 +37,7 @@ The chat events are:
 Example for add a replecement:
 ```
 public void uchatListener(SendChannelMessageEvent event){
-   event.addTag("{pvpmaster}","&cPvP&f&4MASTER&r")
+   event.addTag("{pvpmaster}","&cPvP&f-&4MASTER&r")
 }
 ```
 
