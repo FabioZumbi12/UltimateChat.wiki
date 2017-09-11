@@ -3,7 +3,8 @@
 Here is all permissions for uchat.
 
 ### Commands:
-```uchat.cmd.tell
+```
+uchat.cmd.tell
 uchat.cmd.umsg
 uchat.cmd.broadcast
 uchat.cmd.clear
@@ -15,7 +16,8 @@ uchat.cmd.reload
 ```
 
 ### Chat Related
-```uchat.cant-ignore.<player/channel> - This player/channel can't be ignored
+```
+uchat.cant-ignore.<player/channel> - This player/channel can't be ignored
 uchat.chat.mention - To allow mention players on chat
 uchat.chat.color - To allow use color codes on chat
 uchat.chat.color.formats - To allow use italic, bold and other formats;
@@ -25,7 +27,8 @@ uchat.discord.mention - Allow player to send @everyone and @here to discord (if 
 ```
 
 ### Bypasses
-```uchat.bypass-spam​
+```
+uchat.bypass-spam​
 uchat.bypass-enhancement​
 uchat.bypass-anti-ip​
 uchat.bypass-censor​
