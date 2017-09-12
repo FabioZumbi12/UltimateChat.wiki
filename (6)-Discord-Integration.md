@@ -20,7 +20,7 @@ Enabling discord you will have a simple channels to send/listen messages from di
 
 Additionally, you can set other channel to receive messages about player join/leave and server start/stop. Just set the channel id on uchat `config` file.  
 
-Theres other options like enable send server commands using a discord channel, format for discord > minecraft and hover message, and the permission `uchat.discord.mention` to allow mentions on discord form minecraft.
+Theres other options like enable send server commands using a discord channel, format for discord > minecraft and hover message, and the permission `uchat.discord.mention` to allow mentions on discord form minecraft.  
 
 On Uchat configuration you can set a list of whitelist and blacklist commands too.
 Change the join/leave and start/stop messages on language file.
