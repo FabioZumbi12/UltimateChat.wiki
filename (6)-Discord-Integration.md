@@ -1,6 +1,15 @@
 Use UltimateChat together with your server discord.  
 
+## Discord Features
+
+* Send/receive messages between discord and uchat channels using own channel configuration and formats.
+* Assign channels to listen to join/leave and server start/stop.
+* Allow specific channels to receive server commands from discord. The default is `!cmd {server command}` like `!cmd say Hi!`.
+* Update the `playing` status of bot with the amount of online players (customizable on lang file).
+
 Enabling discord you will have a simple channels to send/listen messages from discord > minecraft (and inverse) with a few configurations.  
+
+***
 
 ### To start using uchat with you discord channels follow this steps (may vary between Sponge and Bukkit)  
 
@@ -10,6 +19,8 @@ Enabling discord you will have a simple channels to send/listen messages from di
 * Just reload and if the token is correct you will see the message with **[JDA] Successful Login** on your console.
 
 
+***
+
 ### Now you need to enable the channels you want to use together with discord:  
 * Go to channels folder and open a channel file.
 * On `discord` option change the `mode` to `SEND, LISTEN or BOTH` (self explanatory).
@@ -17,6 +28,8 @@ Enabling discord you will have a simple channels to send/listen messages from di
 * Now go to the discord text channel you want to link with a uchat channel and right-click in the channel name and choose `Copy ID`.
 * Paste this id on `channelID` of uchat channel file configuration.
 * Reload uchat and start to use this channel to send;receiver messages from/to discord.
+
+***
 
 Additionally, you can set other channel to receive messages about player join/leave and server start/stop. Just set the channel id on uchat `config` file.  
 
