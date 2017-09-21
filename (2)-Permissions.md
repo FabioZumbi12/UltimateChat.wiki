@@ -14,7 +14,7 @@ uchat.cmd.reload
 ```
 
 ### Channels:
-Permissions for global and local channels are given by default on bukkit servers.
+Permissions for global and local channels are given by default for all players on bukkit servers.
 ```
 uchat.channel.{channel}.read
 uchat.channel.{channel}.write
