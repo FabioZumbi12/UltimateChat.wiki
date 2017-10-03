@@ -55,7 +55,7 @@ To send messages the player need to have read and write permissions.​
 > **/chat newchannel {channel-name} {alias} {color}** - _uchat.cmd.newchannel_  
 > Creates a new Channel.
 
-> **/chat delchannel {channel-name} ** - _uchat.cmd.delchannel_  
+> **/chat delchannel {channel-name}** - _uchat.cmd.delchannel_  
 > Deletes a Channel.
 
 > **/chat reload** - _uchat.cmd.reload_, uchat.admin_, OP or from console  
