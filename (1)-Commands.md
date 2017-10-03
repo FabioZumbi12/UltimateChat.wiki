@@ -49,5 +49,14 @@ To send messages the player need to have read and write permissions.​
 > **/chat ignore {channel/player}** - _uchat.cmd.ignore.player_ or _uchat.cmd.ignore.channel_  
 > To ignore a channel or player and dont receive the channel/player messages.
 
+> **/chat chconfig {channel} {key} {value}** - _uchat.cmd.chconfig_  
+> Edit a channel config. Use TAB to see available keys to edit.
+
+> **/chat newchannel {channel-name} {alias} {color}** - _uchat.cmd.newchannel_  
+> Creates a new Channel.
+
+> **/chat delchannel {channel-name} ** - _uchat.cmd.delchannel_  
+> Deletes a Channel.
+
 > **/chat reload** - _uchat.cmd.reload_, uchat.admin_, OP or from console  
 > Reload the config and language files.
