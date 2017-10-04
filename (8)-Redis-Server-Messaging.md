@@ -42,6 +42,6 @@ the result will be:
 > PONG
 
 ## Setup on Uchat Configuration
-On UChat, you just need to enable on config file in `jedis > enable`. Host, password and port is not needed for a default installation.
+On UChat, you just need to enable on config file in `jedis > enable`. Host, password and port is not needed for a default installation. Then, enable on channel files setting to `jedis: true` to enable a channel for jedis (Redis).
 
 Dont forget to change the `server-id` for each server you will use redis. If the id is the same on more the one server, the messages will not be sent (and will be ignored).
