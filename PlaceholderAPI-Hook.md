@@ -1,4 +1,4 @@
-You can use UChat together with PlaceholderAPI to increase a lot the amount of tag you can use in your chats.
+You can use UChat together with PlaceholderAPI to increase a lot the amount of tags you can use in your chats.
 
 PlaceholderAPI  placeholders will be automatically parsed without any additional configuration, and is used on uchat tags like is normally, like `%placeholderapi_name%` and not with `{uchat_placeholder}` like is with uchat placeholders.
 
