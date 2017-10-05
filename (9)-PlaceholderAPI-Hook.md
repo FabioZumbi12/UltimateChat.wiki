@@ -9,7 +9,7 @@ UChat register some placeholders to be used with other plugins or sidebars:
 
 * **%uchat_player_channel_name%** - Show the actual channel name;
 * **%uchat_player_channel_alias%** - Show the actual channel alias;
-* **%uchat_player_tell_with%** - Show name of the player is locked private messages;
+* **%uchat_player_tell_with%** - Show the name of the player is locked private messages;
 * **%uchat_player_ignoring%** - Show the name of the player is ignoring;
 
 
