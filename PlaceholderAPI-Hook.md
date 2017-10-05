@@ -2,6 +2,8 @@ You can use UChat together with PlaceholderAPI to increase a lot the amount of t
 
 PlaceholderAPI  placeholders will be automatically parsed without any additional configuration, and is used on uchat tags like is normally, like `%placeholderapi_name%` and not with `{uchat_placeholder}` like is with uchat placeholders.
 
+**UChat supports normal and relation placeholders.**
+
 ## Uchat Placeholders:
 UChat register some placeholders to be used with other plugins or sidebars:
 
