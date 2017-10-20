@@ -35,7 +35,7 @@ uchat.discord.mention - Allow player to send @everyone and @here to discord (if 
 ### Chat Spy:
 To allow a non op to spy messages, the command permission and one chat-spy permission need to be given to player/group.
 ```
-uchat.cmd.spy - Command to enable/disable Spy. This permision only allow the command usage;
+uchat.cmd.spy - Command to enable/disable Spy. This permission only allow the command usage;
 uchat.chat-spy.all - Spy all channels, players and private;
 uchat.chat-spy.bypass - Don't allow your messages and privates to be spied (op by default);
 uchat.chat-spy.private - Allow spy private messages;
