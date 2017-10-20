@@ -38,3 +38,5 @@ Theres other options like enable send server commands using a discord channel, f
 
 On Uchat configuration you can set a list of whitelist and blacklist commands too.
 Change the join/leave and start/stop messages on language file.
+
+If using server-commands option, you can set a channel to listen only for server and player commands. If you set a Discord channel to do this, you dont need to use the server-command `alias` to send commands. The server-command `alias` is only needed if you is using a uchat channels to send commands.
