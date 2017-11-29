@@ -1,6 +1,7 @@
 Here is all permissions for uchat.
 
-### Default permissions:
+### Default Permissions:
+This is the default permission, given for all players without need to set again.
 ```
 Bukkit:
    uchat.player - Includes the following perms:
