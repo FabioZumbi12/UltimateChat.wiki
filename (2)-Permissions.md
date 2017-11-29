@@ -3,7 +3,7 @@ Here is all permissions for uchat.
 ### Default permissions:
 ```
 Bukkit:
--> uchat.player - Includes the following perms:
+uchat.player - Includes the following perms:
       uchat.cmd.ignore.player
       uchat.cmd.ignore.channel
       uchat.cant-ignore.local
