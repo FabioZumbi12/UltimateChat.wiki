@@ -1,5 +1,35 @@
 Here is all permissions for uchat.
 
+### Default permissions:
+```
+Bukkit:
+-> uchat.player - Includes the following perms:
+      uchat.cmd.ignore.player
+      uchat.cmd.ignore.channel
+      uchat.cant-ignore.local
+      uchat.cmd.tell
+      uchat.cmd.clear
+      uchat.chat.click-urls
+      uchat.channel.global.read
+      uchat.channel.global.write
+      uchat.channel.local.read
+      uchat.channel.local.write
+      uchat.password
+
+Sponge:
+      uchat.cmd.ignore.player
+      uchat.cmd.ignore.channel
+      uchat.cant-ignore.local
+      uchat.cmd.tell
+      uchat.cmd.clear
+      uchat.chat.click-urls
+      uchat.channel.global.read
+      uchat.channel.global.write
+      uchat.channel.local.read
+      uchat.channel.local.write
+      uchat.password
+```
+
 ### Commands:
 ```
 uchat.cmd.tell
