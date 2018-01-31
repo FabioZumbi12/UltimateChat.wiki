@@ -7,9 +7,19 @@ PlaceholderAPI  placeholders will be automatically parsed without any additional
 ## Uchat Placeholders:
 UChat register some placeholders to be used with other plugins or sidebars:
 
+### Bukkit/Spigot
+Download: [PlaceholdersAPI by clip](https://www.spigotmc.org/resources/placeholderapi.6245/)
 * **%uchat_player_channel_name%** - Show the actual channel name;
 * **%uchat_player_channel_alias%** - Show the actual channel alias;
 * **%uchat_player_tell_with%** - Show the name of the player is locked private messages;
 * **%uchat_player_ignoring%** - Show the name of the player is ignoring;
+
+
+### Sponge 
+Download: [PlaceholderAPI by rojo8399](https://ore.spongepowered.org/rojo8399/PlaceholderAPI)
+* **%uchat-channelname%** - Show the actual channel name;
+* **%uchat-channelalias%** - Show the actual channel alias;
+* **%uchat-tellwith%** - Show the name of the player is locked private messages;
+* **%uchat-ignoring%** - Show the name of the player is ignoring;
 
 
