@@ -66,7 +66,6 @@ Usage Example:
 UCChannel channel = UChat.get().getAPI().getPlayerChannel(sender);
 if (channel != null){
    channel.sendMessage(sender, message, true);
-   channel
 }
 ```
 
