@@ -49,6 +49,10 @@ To send messages the player need to have read and write permissions.​
 > **/chat ignore {channel/player}** - _uchat.cmd.ignore.player_ or _uchat.cmd.ignore.channel_  
 > To ignore a channel or player and dont receive the channel/player messages.
 
+> **/chat msgtoggle [player]** - _uchat.cmd.msgtoggle_  
+> Enable/Disable private messages. Players with `uchat.msgtoggle.others` can change this for other players.  
+> Players with `uchat.msgtoggle.exempt` can still sending private message if player has disabled.
+
 > **/chat chconfig {channel} {key} {value}** - _uchat.cmd.chconfig_  
 > Edit a channel config. Use TAB to see available keys to edit.
 
