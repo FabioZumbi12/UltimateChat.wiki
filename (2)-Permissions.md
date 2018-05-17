@@ -75,9 +75,9 @@ uchat.chat-spy.<channel name> - Allow spy a channel;
 
 ### Bypass:
 ```
-uchat.bypass-spam​
-uchat.bypass-enhancement​
-uchat.bypass-anti-ip​
-uchat.bypass-censor​
-uchat.bypass.costs - To bypass cost to chat on channels;
+uchat.chat.bypass-spam​
+uchat.chat.bypass-enhancement​
+uchat.chat.bypass-anti-ip​
+uchat.chat.bypass-censor​
+uchat.chat.bypass.costs - To bypass cost to chat on channels;
 ```
