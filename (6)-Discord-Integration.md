@@ -14,7 +14,7 @@ Enabling discord you will have a simple channels to send/listen messages from di
 
 ### To start using uchat with you discord channels follow this steps (may vary between Sponge and Bukkit)  
 
-* First of all, you need to download the [JDA Library Loader](http://areaz12server.net.br:8080/job/UltimateChat/) from our jenkins and put on plugins/mods folder (same location as uchat plugin jar).
+* First of all, you need to download the [JDA Library Loader](https://host.areaz12server.net.br:8080/job/UltimateChat/) from our jenkins and put on plugins/mods folder (same location as uchat plugin jar).
 * Follow this instructions to create a bot to use with uChat: https://github.com/reactiflux/discord-irc/wiki/Creating-a-discord-bot-&-getting-a-token
 * After that, go to UltimateChat configuration and put the provided token on `discord > token` and set `use` to **true**.
 * Just reload and if the token is correct you will see the message with **[JDA] Successful Login** on your console.
