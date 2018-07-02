@@ -1,4 +1,5 @@
 Here is all permissions for uchat.
+*Uchat works with all type of permissions plugins*
 
 ### Default Permissions:
 This is the default permissions, given for all players without need to be set again, but can be negated.
