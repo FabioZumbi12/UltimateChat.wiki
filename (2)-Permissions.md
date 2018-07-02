@@ -1,4 +1,4 @@
-Here is all permissions for uchat.
+Here is all permissions for uchat.  
 *Uchat works with all type of permissions plugins*
 
 ### Default Permissions:
