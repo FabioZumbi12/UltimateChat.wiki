@@ -55,13 +55,14 @@ uchat.channel.<channel>.write
 
 ### Chat Related:
 ```
+uchat.chat.newline - Allow the player to use the char "/n" to send multiple line messages; 
 uchat.cant-ignore.<player/channel> - This player/channel can't be ignored
 uchat.chat.mention - To allow mention players on chat
 uchat.chat.color - To allow use color codes on chat
 uchat.chat.color.formats - To allow use italic, bold and other formats;
 uchat.chat.color.magic - To allow use magic;
-uchat.channel.admin - To allow use of channel admin (if exists)​
-uchat.discord.mention - Allow player to send @everyone and @here to discord (if enabled on channel)
+uchat.channel.admin - To allow use of channel admin (if exists)​;
+uchat.discord.mention - Allow player to send @everyone and @here to discord (if enabled on channel);
 ```
 
 ### Chat Spy:
