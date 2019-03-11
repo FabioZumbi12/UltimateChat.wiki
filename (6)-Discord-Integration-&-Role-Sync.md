@@ -37,13 +37,13 @@ Enabling discord you will have a simple channels to send/listen messages from di
 ### Discord Role Syncronization
 To sync your in game groups with discord roles, edit the file `discord-sync.yml`. This config its auto exaplined and easy to setup.
 
-* After discord integration configuration (bot token) you is ready to use the syncronization. 
-* The option `guild-id` is your discord server ID. Just click with right click on your discord server name and on the dropdown windows, is the last information `Copy ID`.
+* After discord integration configuration (bot token) you is ready to use the synchronization. 
+* The option `guild-id` is your discord server ID. Just click with right click on your discord server name and on the dropdown window, is the last information `Copy ID`.
 * The option `group-ids` is where you will put the `ingame-groupname: 'DISCORD-ROLE-ID'`. To get the role id, make that role MENTIONABLE on role configuration, then go to any channel and send the message `\@Rolename` and the ID will be returned.
-* Add only the giveable roles because on player chenge the in-game group, all other roles liste there wil be removed to get the new one.
-* **IMPORTANT:** The bot need to have a Role with the following permissions: **MANAGE NICKNAME** and **MANAGE ROLES**, and the role assigned to your BOT need to be the top of other Roles you want to give to your players, or in the top of hierarchy.
+* Add only the giveable roles because on player change the in-game group, all other roles listed there will be removed to get the new one.
+* **IMPORTANT:** The bot need to have a Role with the following permissions: **MANAGE NICKNAME** and **MANAGE ROLES**, and the role assigned to your BOT need to be on the top of other Roles you want to give to your players, or in the top of hierarchy.
 * In game, the player need to use the command `\discord-sync gen` to generate a code to connect with your discord server (check the permissions page).
-* On Discord, the user need to send a private to your BOT with the message `;;connect <code>` (customizable);
+* On Discord, the user need to send a private message to your BOT with the message `;;connect <code>` (customizable);
 
 
 ***
