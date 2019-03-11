@@ -61,7 +61,8 @@ uchat.discord-sync.cmd.base - Needed to use any discord sync command.
 uchat.discord-sync.cmd.generate - To generate a code to use send to BOT private message to connect in-game with discord role.
 uchat.discord-sync.cmd.generate.others - To generate a code for tother player.
 uchat.discord-sync.cmd.unlink- To discord a in-game player from a discord server.
-uchat.discord-sync.cmd.unlink.others - To disconnect other player..
+uchat.discord-sync.cmd.unlink.others - To disconnect other player.
+uchat.discord-sync.cmd.addgroup - To add in-game groups with your ids.
 ```
 
 ### Chat Related:
