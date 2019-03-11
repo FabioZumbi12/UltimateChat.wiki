@@ -7,6 +7,7 @@ Use UltimateChat together with your server discord.
 * Allow specific channels to receive server commands from discord. The default is `!cmd {server command}` like `!cmd say Hi!`.
 * Update the `playing` status of bot with the amount of online players (customizable on lang file).  
 ![](https://image.prntscr.com/image/WDaKQhiASHK_uCI6Mfcy0w.jpeg)
+* Syncronize your in-game player with server's Dsicord roles.
 
 Enabling discord you will have a simple channels to send/listen messages from discord > minecraft (and inverse) with a few configurations.  
 
