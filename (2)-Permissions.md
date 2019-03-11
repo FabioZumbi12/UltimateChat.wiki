@@ -53,6 +53,17 @@ uchat.channel.<channel>.read
 uchat.channel.<channel>.write
 ```
 
+### Discord Syncronization:
+Permissions for Discord syncronization.
+```
+uchat.discord-sync.role.<discord role ID> - The Discord role ID. Set this role as mentionable and use the command "\@Rolename" in any channel to get the ID
+uchat.discord-sync.cmd.base - Needed to use any discord sync command.
+uchat.discord-sync.cmd.generate - To generate a code to use send to BOT private message to connect in-game with discord role.
+uchat.discord-sync.cmd.generate.others - To generate a code for tother player.
+uchat.discord-sync.cmd.unlink- To discord a in-game player from a discord server.
+uchat.discord-sync.cmd.unlink.others - To disconnect other player..
+```
+
 ### Chat Related:
 ```
 uchat.chat.newline - Allow the player to use the char "/n" to send multiple line messages; 
