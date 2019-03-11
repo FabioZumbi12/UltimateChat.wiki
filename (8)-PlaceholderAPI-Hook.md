@@ -13,7 +13,7 @@ Download: [PlaceholdersAPI by clip](https://www.spigotmc.org/resources/placehold
 * **%uchat_player_channel_alias%** - Show the actual channel alias;
 * **%uchat_player_tell_with%** - Show the name of the player is locked private messages;
 * **%uchat_player_ignoring%** - Show the name of the player is ignoring;
-* **%uchat_placeholder_<uchat placeholder name>%** - Get any of placeholders from uchat;
+* **%uchat_placeholder_\<uchat placeholder name\>%** - Get any of placeholders from uchat;
 * **%uchat_tag_<uchat tag name>%** - Get any of the uchat tags by name and formated from tag section on config;
 
 
