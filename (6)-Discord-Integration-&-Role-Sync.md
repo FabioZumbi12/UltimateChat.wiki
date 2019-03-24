@@ -45,6 +45,66 @@ To sync your in game groups with discord roles, edit the file `discord-sync.yml`
 * In game, the player need to use the command `\discord-sync gen` to generate a code to connect with your discord server (check the permissions page).
 * On Discord, the user need to send a private message to your BOT with the message `;;connect <code>` (customizable);
 
+**Config example (its yaml, but its the same configs for Sponge):**
+```yml
+# Uchat Discord Syncronization file
+# Author: FabioZumbi12
+# We recommend you to use NotePad++ to edit this file and avoid TAB errors!
+# ------------------------------------------------------------------------
+#     In this file you can configure the discord roles synchronization    
+#              between online players and your Discord groups             
+# ------------------------------------------------------------------------
+
+# IMPORTANT NOTE: The BOT need to have a role assigned with MANAGE ROLES and MANAGE NICKNAMES
+# granted, and this role need to be UNDER other roles you want to give to your Discord members!
+# Check our WIKI to see how to setup Synchronization: https://bit.ly/2F3UoRf
+
+# Enable Discord Sync?
+# You need to setup the BOT TOKEN on config.yml and enable Discord first
+enable-sync: true
+
+# The guild ID
+guild-id: '287019824129900544'
+
+# Interval in minutes to send role updates to Discord
+update-interval: 1
+name:
+  # Change the discord nickname to IN-GAME name?
+  to-discord: false
+  # Should send the nickname instead real player name?
+  use-display-name: true
+
+# To get a role ID, mention the role with a \ before it in a Discord channel (e.g. \@rolename)
+# The role need to be MENTIONABLE to allow you to get the id
+group-ids:
+  membro: 
+  - 554142405922783244
+  visitante: 
+  - 554142191551774740
+  group-example: 
+  - 1234567890123
+  veterano: 
+  - 426208612898045954
+
+# All stored players and pendent codes! Try to do not edit this manually!
+sync-database:
+  # Connected players will be here!
+  sync-players:
+    FabioZumbi12: '112312881038589952'
+discord-cmds:
+  # Private BOT command to manage user connections
+  admin: ';;admin'
+  # Private BOT command to admin commands
+  help: ';;help'
+  # Private BOT command to allow users to use the code for Discord in-game connection
+  connect: ';;connect'
+  # Roles allowed to use the admin commands
+  admin-roles:
+  - 554142405922783244
+
+# Use permissions or just set the rank if the player is on group set on config?
+require-perms: false
+```
 
 ***
 
