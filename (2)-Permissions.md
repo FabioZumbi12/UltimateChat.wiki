@@ -68,16 +68,17 @@ uchat.discord-sync.cmd.addgroup - To add in-game groups with your ids.
 
 ### Chat Related:
 ```
-uchat.chat.newline - Allow the player to use the char "/n" to send multiple line messages; 
-uchat.cant-ignore.<player/channel> - This player/channel can't be ignored
-uchat.chat.mention - To allow mention players on chat
-uchat.chat.color - To allow use color codes on chat
-uchat.chat.color.formats - To allow use italic, bold and other formats;
-uchat.chat.color.magic - To allow use magic;
-uchat.channel.admin - To allow use of channel admin (if exists)​;
-uchat.discord.mention - Allow player to send @everyone and @here to discord (if enabled on channel);
+uchat.chat.newline - Allow the player to use the char "/n" to send multiple line messages;  
+uchat.cant-ignore.<player/channel> - This player/channel can't be ignored;  
+uchat.chat.mention - To allow mention players on chat;  
+uchat.chat.color - To allow use color codes on chat;  
+uchat.chat.color.formats - To allow use italic, bold and other formats;  
+uchat.chat.color.magic - To allow use magic;  
+uchat.channel.admin - To allow use of channel admin (if exists)​;  
+uchat.discord.mention - Allow player to send @everyone and @here to discord (if enabled on channel);  
 uchat.discord.hide - The player with this perm will be hide of total online players count on discord status;  
 uchat.see-vanish - Allow player to talk with vanished players;  
+uchat.auto-msgtoggle - To auto-enable private messages on login;
 ```
 
 ### Chat Spy:
