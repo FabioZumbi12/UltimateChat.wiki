@@ -38,6 +38,7 @@ uchat.cmd.tell
 uchat.cmd.spy
 uchat.cmd.umsg
 uchat.cmd.broadcast
+uchat.cmd.addfilter
 uchat.cmd.clear
 uchat.cmd.clear-all
 uchat.cmd.mute
@@ -75,6 +76,7 @@ uchat.chat.color.formats - To allow use italic, bold and other formats;
 uchat.chat.color.magic - To allow use magic;
 uchat.channel.admin - To allow use of channel admin (if exists)​;
 uchat.discord.mention - Allow player to send @everyone and @here to discord (if enabled on channel);
+uchat.see-vanish - Allow player to talk with vanished players;  
 ```
 
 ### Chat Spy:
