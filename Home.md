@@ -9,6 +9,6 @@ Bukkit: https://dev.bukkit.org/projects/uchat
 Sponge: https://ore.spongepowered.org/FabioZumbi12/UltimateChat
 
 ## Dev Builds:
-Dev build on Jenkins: [![Build Status](http://areaz12server.net.br:8080/buildStatus/icon?job=UltimateChat)](http://areaz12server.net.br:8080/job/UltimateChat/)
+Dev build on Jenkins: [![Build Status](http://areaz12server.net.br:8081/buildStatus/icon?job=UltimateChat)](http://areaz12server.net.br:8081/job/UltimateChat/)
 
 ***
