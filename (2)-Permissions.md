@@ -68,6 +68,7 @@ uchat.discord-sync.cmd.addgroup - To add in-game groups with your ids.
 
 ### Chat Related:
 ```
+uchat.chat.hand - Allow player to use @hand and be replaced by item;
 uchat.chat.newline - Allow the player to use the char "/n" to send multiple line messages;  
 uchat.cant-ignore.<player/channel> - This player/channel can't be ignored;  
 uchat.chat.mention - To allow mention players on chat;  
