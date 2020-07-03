@@ -73,6 +73,7 @@ uchat.chat.newline - Allow the player to use the char "/n" to send multiple line
 uchat.cant-ignore.<player/channel> - This player/channel can't be ignored;  
 uchat.chat.mention - To allow mention players on chat;  
 uchat.chat.color - To allow use color codes on chat;  
+uchat.chat.color.hex - To allow use RGB hex color codes on chat;  
 uchat.chat.color.formats - To allow use italic, bold and other formats;  
 uchat.chat.color.magic - To allow use magic;  
 uchat.channel.admin - To allow use of channel admin (if exists)​;  
