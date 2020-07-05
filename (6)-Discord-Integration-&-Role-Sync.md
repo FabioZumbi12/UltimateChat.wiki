@@ -35,7 +35,7 @@ Enabling discord you will have a simple channels to send/listen messages from di
 ***
 
 ### Discord Role Syncronization
-To sync your in game groups with discord roles, edit the file `discord-sync.yml`. This config its auto exaplined and easy to setup.
+To sync your in game groups with discord roles, edit the file `discord-sync.yml`. This config is auto explained and easy to setup.
 
 * After discord integration configuration (bot token) you is ready to use the synchronization. 
 * The option `guild-id` is your discord server ID. Just click with right click on your discord server name and on the dropdown window, is the last information `Copy ID`.
