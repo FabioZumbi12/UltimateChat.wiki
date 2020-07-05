@@ -38,8 +38,8 @@ Enabling discord you will have a simple channels to send/listen messages from di
 To sync your in game groups with discord roles, edit the file `discord-sync.yml`. This config is auto explained and easy to setup.
 
 ___
-**First pass:** Inside your server, the player need to use the command `\discord-sync gen` to generate a code to connect with your discord server (check the permissions page).
-**Second pass:** On Discord, the user need to send a private message to your BOT with the message `;;connect <code>` (customizable);
+**First pass:** Inside your server, the player need to use the command `\discord-sync gen` to generate a code to connect with your discord server (check the permissions page).  
+**Second pass:** On Discord, the user need to send a private message to your BOT with the message `;;connect <code>` (customizable);  
 ___
 
 Some other actions:
