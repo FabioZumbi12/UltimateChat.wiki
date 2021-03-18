@@ -11,4 +11,7 @@ Sponge: https://ore.spongepowered.org/FabioZumbi12/UltimateChat
 ## Dev Builds:
 Dev build on Jenkins: [![Build Status](http://areaz12server.net.br:8081/buildStatus/icon?job=UltimateChat)](http://areaz12server.net.br:8081/job/UltimateChat/)
 
-***
+## Video Tutorials:
+(PT-BR) Configurando as cores dos canais Local/Global e configurando a tag SimpleClans:
+
+[![Assistir o vídeo](https://img.youtube.com/vi/OXEGbJud4N8/hqdefault.jpg)](https://youtu.be/OXEGbJud4N8)
